@@ -1,0 +1,92 @@
+:root {
+    --blink-blue-color: #3a96ff;
+    --drag-over-pseudo-green: rgb(0, 201, 0);
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    height: auto;
+    background-color: #ffffff;
+}
+
+.stack-container{ 
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 20px;
+    padding: 50px;
+    border: 1px solid black;
+}
+
+.stack-item {
+    color: rgb(40, 40, 40);
+    padding: 15px;
+    background-color: #fdfdfd;
+    border-radius: 8px;
+    border: 2px solid black;
+    box-shadow: 3px 3px 8px #d1d1d1;
+}
+
+
+.stack-item.pseudo-placeholder-item {
+    border-style: dashed;
+    border-color: gray;
+    color: gray;
+}
+
+.stack-item.drag-over-pseudo {
+    border-color: var(--drag-over-pseudo-green);
+    background-color: #dbffdc;
+    color: var(--drag-over-pseudo-green);
+}
+
+.valid-drop {
+    animation: validDrop 3s ease-in-out;
+}
+
+@keyframes validDrop {
+    from {
+        border-color: var(--blink-blue-color);
+        border-width: 3px;
+    } 
+    20% {
+        border-color: black;
+        border-width: 3px;
+    }
+    40% {
+        border-color: var(--blink-blue-color);
+        border-width: 3px;
+
+    }
+    60% {
+        border-color: black;
+        border-width: 3px;
+
+    }
+    80% {
+        border-color: var(--blink-blue-color);
+        border-width: 3px;
+    }
+    to {
+        border-color: black;
+        border-width: 2px;
+    }
+}
+
+.drag-in-progress {
+    /* opacity: 0.5;
+    transition: opacity 0.3s; */
+}
+
+

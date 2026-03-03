@@ -1,0 +1,32 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.app-container {
+    height: auto;
+    background-color: #404040;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+
+.drag-enabled-container {
+    padding: 10px 20px;
+    width: 100px;
+    margin: 10px;
+    background-color: gray;
+    border-radius: 8px;
+    border: 2px solid black;
+}
+
+.drop-target {
+    margin: 10px;
+    background-color: #404040;
+    border-radius: 8px;
+    border: 2px dashed black;
+    height: 500px;
+    width: 500px;
+}
